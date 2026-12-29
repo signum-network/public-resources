@@ -45,17 +45,21 @@ You will need to create a PR in order to add your pool.
     {
       "id": "your-pool-unique-name",
       "name": "Your Pool Unique Name",
-      "url": "https://your-pool-unique-url.com"
+      "url": "https://your-pool-unique-url.com",
+      "accountId": "your-pool-numeric-account-id"
     }
 ```
 > URL must be the mining URL which miners will send "deadlines"
+
+> `accountId` is the numeric account ID of the pool, i.e. the reward recipient miners assign to when joining (`poolAccount` in `<pool-url>/api/getConfig`). It must be a string, as the ID can exceed the safe integer range of JavaScript. Wallets need it to offer joining the pool.
 
 **Example**
 ```json
     {
       "id": "my-signum-pool",
       "name": "My Signum Pool",
-      "url": "https://my-signum-pool.com"
+      "url": "https://my-signum-pool.com",
+      "accountId": "12345678901234567890"
     }
 ```
 
